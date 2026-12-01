@@ -75,13 +75,21 @@ function load() {
     seed.exercises.forEach(ex => {
       if (!have.has(ex.id)) stored.exercises.push(JSON.parse(JSON.stringify(ex)));
     });
+    const haveSched = new Set((stored.schedule || []).map(x => x.id));
+    (seed.schedule || []).forEach(c => {
+      if (!haveSched.has(c.id)) stored.schedule.push(JSON.parse(JSON.stringify(c)));
+    });
+    const haveEv = new Set((stored.events || []).map(x => x.id));
+    (seed.events || []).forEach(ev => {
+      if (!haveEv.has(ev.id)) stored.events.push(JSON.parse(JSON.stringify(ev)));
+    });
     stored.seedVersion = seed.seedVersion;
   }
   stored.settings = Object.assign(
     { weekdayStart: "17:00", weekdayEnd: "21:30", weekendStart: "10:00", weekendEnd: "18:00" },
     stored.settings || {}
   );
-  ["timetable", "events", "exercises", "plans"].forEach(k => { if (!Array.isArray(stored[k])) stored[k] = []; });
+  ["timetable", "events", "exercises", "plans", "schedule"].forEach(k => { if (!Array.isArray(stored[k])) stored[k] = []; });
   data = stored;
   save();
 }
@@ -94,11 +102,18 @@ function studyWindow(dateStr) {
     : { start: s.weekdayStart, end: s.weekdayEnd };
 }
 
+function classesOn(dateStr) {
+  const dow = parseDate(dateStr).getDay();
+  return data.timetable
+    .filter(c => c.day === dow)
+    .concat((data.schedule || []).filter(c => c.date === dateStr))
+    .sort((a, b) => toMin(a.start) - toMin(b.start));
+}
+
 function freeSlots(dateStr) {
   const win = studyWindow(dateStr);
   if (!win.start || !win.end || toMin(win.end) - toMin(win.start) < MIN_SLOT_MIN) return [];
-  const busy = data.timetable
-    .filter(c => c.day === parseDate(dateStr).getDay())
+  const busy = classesOn(dateStr)
     .map(c => [toMin(c.start), toMin(c.end)])
     .sort((a, b) => a[0] - b[0]);
   const slots = [];
@@ -213,7 +228,7 @@ function sessionBlock(plan, a) {
 function renderToday(root) {
   const t = todayStr();
   const dow = parseDate(t).getDay();
-  const classes = data.timetable.filter(c => c.day === dow).sort((a, b) => toMin(a.start) - toMin(b.start));
+  const classes = classesOn(t);
   const sessions = [];
   data.plans.filter(p => p.active).forEach(p => p.assignments.forEach(a => {
     if (a.date === t) sessions.push({ plan: p, a });
@@ -254,7 +269,7 @@ function renderWeek(root) {
     const ds = addDays(start, i);
     const dow = parseDate(ds).getDay();
     const isToday = ds === todayStr();
-    const classes = data.timetable.filter(c => c.day === dow).sort((a, b) => toMin(a.start) - toMin(b.start));
+    const classes = classesOn(ds);
     const sessions = [];
     data.plans.filter(p => p.active).forEach(p => p.assignments.forEach(a => {
       if (a.date === ds) sessions.push(a);
@@ -360,7 +375,31 @@ function renderTimetable(root) {
           }
         } }, "✕"))) : h("span", { class: "muted small" }, "No classes")));
   });
+  const t = todayStr();
+  const upcomingDated = (data.schedule || [])
+    .filter(c => c.date >= t)
+    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : toMin(a.start) - toMin(b.start)));
+  const shownDated = upcomingDated.slice(0, 60);
+  const dated = h("section", { class: "card" },
+    h("h2", {}, "Classes from your school calendar"),
+    h("p", { class: "sub" },
+      upcomingDated.length
+        ? upcomingDated.length + " sessions coming up — showing the next " + shownDated.length + ". These also block revision slots."
+        : "No imported classes. Send me your calendar link or file and I will load it."),
+    shownDated.length ? shownDated.map(c => h("div", { class: "row" },
+      h("span", { class: "time" }, shortDate(c.date) + " · " + c.start + "–" + c.end),
+      h("span", { class: "dot", style: "background:" + subjectColor(c.subject) }),
+      h("span", { class: "grow" }, c.label || c.subject),
+      c.room ? h("span", { class: "chip muted" }, c.room) : null,
+      h("button", { class: "btn tiny danger", onclick: () => {
+        if (confirm("Delete this session?")) {
+          data.schedule = data.schedule.filter(x => x.id !== c.id);
+          save();
+          render();
+        }
+      } }, "✕"))) : null);
   root.append(list);
+  root.append(dated);
 }
 
 function selectControl(options, value, allLabel, onchange) {

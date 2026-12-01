@@ -16,7 +16,7 @@ Requires Chrome or Edge (Edge is already on every Windows PC).
 
 - **Today** — your classes, upcoming tests/deadlines, and today's revision exercises with checkboxes.
 - **Week** — full week view with classes, revision sessions, and events.
-- **Timetable** — add your weekly classes; free slots for revision are computed from these.
+- **Timetable** — your real class schedule from your Efrei calendar (dated sessions with rooms), plus any weekly classes you add yourself. Free slots for revision are computed from all of these.
 - **Exercises** — your exercise bank. Ships with 39 starter integral exercises (by topic: substitution, by parts, partial fractions, trig, definite integrals, mixed). Tick them off when solved, or add your own.
 - **Revision plan** — pick a subject, a test date, and exercises per session. It spreads the exercises over your free slots between now and the test, and warns you if everything doesn't fit.
 - **Tests & deadlines** — anything with a date.
