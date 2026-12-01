@@ -1,5 +1,5 @@
 window.DEFAULT_DATA = {
-  "seedVersion": 3,
+  "seedVersion": 4,
   "settings": {
     "weekdayStart": "17:00",
     "weekdayEnd": "21:30",
@@ -193,11 +193,50 @@ window.DEFAULT_DATA = {
   ],
   "plans": [
     {
-      "id": "plan-calc1-de",
+      "id": "plan-kholle-demos",
       "subject": "Maths",
-      "goal": "Calculus 1 — Integrals DE (Mon Dec 14, 08:00, B009)",
-      "testDate": "2026-12-14",
-      "perSession": 4,
+      "goal": "Khôlle — finish the 3 remaining theorem demos (Lagrange, L'Hôpital, Torricelli–Barrow) by Wednesday",
+      "testDate": "2026-12-03",
+      "perSession": 2,
+      "dayOverrides": null,
+      "topics": [
+        "Khôlle — demonstrations (I.6–8)"
+      ],
+      "startDate": "2026-12-01",
+      "assignments": [
+        {
+          "date": "2026-12-01",
+          "start": "17:00",
+          "end": "21:30",
+          "exerciseIds": [
+            "kh-demo-06",
+            "kh-demo-07"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "start": "19:10",
+          "end": "21:30",
+          "exerciseIds": [
+            "kh-demo-08"
+          ]
+        }
+      ],
+      "planned": 3,
+      "total": 3,
+      "active": true,
+      "createdAt": 1764600000000
+    },
+    {
+      "id": "plan-kholle-analyses",
+      "subject": "Maths",
+      "goal": "Khôlle — the 8 function analyses (a–h) by Friday",
+      "testDate": "2026-12-05",
+      "perSession": 3,
+      "dayOverrides": null,
+      "topics": [
+        "Khôlle — function analyses (II)"
+      ],
       "startDate": "2026-12-02",
       "assignments": [
         {
@@ -205,10 +244,9 @@ window.DEFAULT_DATA = {
           "start": "19:10",
           "end": "21:30",
           "exerciseIds": [
-            "int-001",
-            "int-002",
-            "int-003",
-            "int-004"
+            "kh-ana-a",
+            "kh-ana-b",
+            "kh-ana-c"
           ]
         },
         {
@@ -216,10 +254,9 @@ window.DEFAULT_DATA = {
           "start": "19:20",
           "end": "21:30",
           "exerciseIds": [
-            "int-005",
-            "int-006",
-            "int-007",
-            "int-008"
+            "kh-ana-d",
+            "kh-ana-e",
+            "kh-ana-f"
           ]
         },
         {
@@ -227,10 +264,69 @@ window.DEFAULT_DATA = {
           "start": "17:00",
           "end": "21:30",
           "exerciseIds": [
-            "int-009",
-            "int-010",
-            "int-011",
-            "int-012"
+            "kh-ana-g",
+            "kh-ana-h"
+          ]
+        }
+      ],
+      "planned": 8,
+      "total": 8,
+      "active": true,
+      "createdAt": 1764600000000
+    },
+    {
+      "id": "plan-td-integrals",
+      "subject": "Maths",
+      "goal": "TD integrals until the DE — 3/day, 5 on Fri & weekend, progressive difficulty",
+      "testDate": "2026-12-14",
+      "perSession": 3,
+      "dayOverrides": {
+        "0": 5,
+        "5": 5,
+        "6": 5
+      },
+      "topics": [
+        "TD 5 — Basic primitives",
+        "TD 5 — Definite integrals",
+        "TD 5 — Substitution",
+        "TD 5 — Integration by parts",
+        "TD 5 — Rational functions",
+        "TD 5 — Definite integrals & symmetry",
+        "TD 5 — Exam-style (chapter test)",
+        "TD 5 — Fundamental theorem"
+      ],
+      "startDate": "2026-12-02",
+      "assignments": [
+        {
+          "date": "2026-12-02",
+          "start": "19:10",
+          "end": "21:30",
+          "exerciseIds": [
+            "td-001",
+            "td-002",
+            "td-003"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "start": "19:20",
+          "end": "21:30",
+          "exerciseIds": [
+            "td-004",
+            "td-005",
+            "td-006"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "start": "17:00",
+          "end": "21:30",
+          "exerciseIds": [
+            "td-007",
+            "td-008",
+            "td-009",
+            "td-010",
+            "td-011"
           ]
         },
         {
@@ -238,10 +334,11 @@ window.DEFAULT_DATA = {
           "start": "10:00",
           "end": "18:00",
           "exerciseIds": [
-            "int-013",
-            "int-014",
-            "int-015",
-            "int-016"
+            "td-012",
+            "td-013",
+            "td-014",
+            "td-015",
+            "td-016"
           ]
         },
         {
@@ -249,10 +346,11 @@ window.DEFAULT_DATA = {
           "start": "10:00",
           "end": "18:00",
           "exerciseIds": [
-            "int-017",
-            "int-018",
-            "int-019",
-            "int-020"
+            "td-017",
+            "td-018",
+            "td-019",
+            "td-020",
+            "td-021"
           ]
         },
         {
@@ -260,10 +358,9 @@ window.DEFAULT_DATA = {
           "start": "19:10",
           "end": "21:30",
           "exerciseIds": [
-            "int-021",
-            "int-022",
-            "int-023",
-            "int-024"
+            "td-022",
+            "td-023",
+            "td-024"
           ]
         },
         {
@@ -271,10 +368,9 @@ window.DEFAULT_DATA = {
           "start": "17:00",
           "end": "21:30",
           "exerciseIds": [
-            "int-025",
-            "int-026",
-            "int-027",
-            "int-028"
+            "td-025",
+            "td-026",
+            "td-027"
           ]
         },
         {
@@ -282,10 +378,9 @@ window.DEFAULT_DATA = {
           "start": "18:10",
           "end": "21:30",
           "exerciseIds": [
-            "int-029",
-            "int-030",
-            "int-031",
-            "int-032"
+            "td-028",
+            "td-029",
+            "td-030"
           ]
         },
         {
@@ -293,10 +388,9 @@ window.DEFAULT_DATA = {
           "start": "19:20",
           "end": "21:30",
           "exerciseIds": [
-            "int-033",
-            "int-034",
-            "int-035",
-            "int-036"
+            "td-031",
+            "td-032",
+            "td-033"
           ]
         },
         {
@@ -304,17 +398,46 @@ window.DEFAULT_DATA = {
           "start": "17:00",
           "end": "21:30",
           "exerciseIds": [
-            "int-037",
-            "int-038",
-            "int-039"
+            "td-034",
+            "td-035",
+            "td-036",
+            "td-037",
+            "td-038"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "start": "12:10",
+          "end": "18:00",
+          "exerciseIds": [
+            "td-039",
+            "td-040",
+            "td-041",
+            "td-042",
+            "td-043"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "18:00",
+          "exerciseIds": [
+            "td-044",
+            "td-045",
+            "td-046",
+            "td-047",
+            "td-048"
           ]
         }
       ],
-      "planned": 39,
-      "total": 39,
+      "planned": 48,
+      "total": 48,
       "active": true,
       "createdAt": 1764600000000
     }
+  ],
+  "removedPlans": [
+    "plan-calc1-de"
   ],
   "schedule": [
     {
@@ -2497,6 +2620,478 @@ window.DEFAULT_DATA = {
     }
   ],
   "exercises": [
+    {
+      "id": "td-001",
+      "subject": "Maths",
+      "topic": "TD 5 — Basic primitives",
+      "statement": "Primitive of x ↦ 3",
+      "answer": "3x + C",
+      "difficulty": 1
+    },
+    {
+      "id": "td-002",
+      "subject": "Maths",
+      "topic": "TD 5 — Basic primitives",
+      "statement": "Primitive of x ↦ 2x − 5",
+      "answer": "x² − 5x + C",
+      "difficulty": 1
+    },
+    {
+      "id": "td-003",
+      "subject": "Maths",
+      "topic": "TD 5 — Basic primitives",
+      "statement": "Primitive of x ↦ −4x + 7",
+      "answer": "−2x² + 7x + C",
+      "difficulty": 1
+    },
+    {
+      "id": "td-004",
+      "subject": "Maths",
+      "topic": "TD 5 — Basic primitives",
+      "statement": "Primitive of x ↦ 5x³ + 7x² − 3x",
+      "answer": "(5/4)x⁴ + (7/3)x³ − (3/2)x² + C",
+      "difficulty": 1
+    },
+    {
+      "id": "td-005",
+      "subject": "Maths",
+      "topic": "TD 5 — Basic primitives",
+      "statement": "Primitive of x ↦ 4eˣ + e⁻ˣ",
+      "answer": "4eˣ − e⁻ˣ + C",
+      "difficulty": 1
+    },
+    {
+      "id": "td-006",
+      "subject": "Maths",
+      "topic": "TD 5 — Basic primitives",
+      "statement": "Primitive of x ↦ x + 5/x − 2√x + 3·∛x",
+      "answer": "x²/2 + 5·ln|x| − (4/3)·x^(3/2) + (9/4)·x^(4/3) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-007",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals",
+      "statement": "∫₀¹ t·e^(t²) dt",
+      "answer": "(e − 1)/2",
+      "difficulty": 2
+    },
+    {
+      "id": "td-008",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals",
+      "statement": "∫₀¹ t²·(t³ + 2)⁵ dt",
+      "answer": "(3⁶ − 2⁶)/18",
+      "difficulty": 2
+    },
+    {
+      "id": "td-009",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals",
+      "statement": "∫₀¹ √(3x + 1) dx",
+      "answer": "14/9",
+      "difficulty": 2
+    },
+    {
+      "id": "td-010",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ 3·cos(2x + 1)",
+      "answer": "(3/2)·sin(2x + 1) + C",
+      "difficulty": 1
+    },
+    {
+      "id": "td-011",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ x·(x² + 1)²⁰²³",
+      "answer": "(x² + 1)²⁰²⁴/4048 + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-012",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ sin(2x)·cos(2x)",
+      "answer": "−cos(4x)/8 + C  (or sin²(2x)/4 + C)",
+      "difficulty": 2
+    },
+    {
+      "id": "td-013",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ 5x·e^(−x² + 1)",
+      "answer": "−(5/2)·e^(−x² + 1) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-014",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ x·√(x² + 1)",
+      "answer": "(1/3)·(x² + 1)^(3/2) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-015",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ ln(x)/x",
+      "answer": "(ln x)²/2 + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-016",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ (x + 1)/(x² + 2x + 2)⁴",
+      "answer": "−1/(6·(x² + 2x + 2)³) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-017",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ e²ˣ/(1 + e²ˣ)",
+      "answer": "(1/2)·ln(1 + e²ˣ) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-018",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ 1/(eˣ − 1)",
+      "answer": "ln|eˣ − 1| − x + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-019",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "Primitive of x ↦ x/√(1 − x²)",
+      "answer": "−√(1 − x²) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-020",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "∫ ln x/(x·(ln²x + 1)) dx",
+      "answer": "(1/2)·ln(ln²x + 1) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-021",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "∫ x²/cos²(x³) dx",
+      "answer": "tan(x³)/3 + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-022",
+      "subject": "Maths",
+      "topic": "TD 5 — Substitution",
+      "statement": "∫ cos x/√(2 + sin x) dx",
+      "answer": "2·√(2 + sin x) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-023",
+      "subject": "Maths",
+      "topic": "TD 5 — Integration by parts",
+      "statement": "∫ x·arctan x dx",
+      "answer": "((x² + 1)/2)·arctan x − x/2 + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-024",
+      "subject": "Maths",
+      "topic": "TD 5 — Integration by parts",
+      "statement": "∫ sin(ln x) dx",
+      "answer": "(x/2)·(sin(ln x) − cos(ln x)) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-025",
+      "subject": "Maths",
+      "topic": "TD 5 — Integration by parts",
+      "statement": "∫ eˣ·ln(1 + eˣ) dx",
+      "answer": "(1 + eˣ)·(ln(1 + eˣ) − 1) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-026",
+      "subject": "Maths",
+      "topic": "TD 5 — Integration by parts",
+      "statement": "∫ x·e^(−x) dx",
+      "answer": "−(x + 1)·e^(−x) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-027",
+      "subject": "Maths",
+      "topic": "TD 5 — Integration by parts",
+      "statement": "∫ (x² − 2x + 3)·ln x dx",
+      "answer": "(x³/3 − x² + 3x)·ln x − x³/9 + x²/2 − 3x + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-028",
+      "subject": "Maths",
+      "topic": "TD 5 — Integration by parts",
+      "statement": "∫ x²·eˣ·sin x dx",
+      "answer": "(eˣ/2)·[(x² − 1)·sin x − (x − 1)²·cos x] + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-029",
+      "subject": "Maths",
+      "topic": "TD 5 — Rational functions",
+      "statement": "∫ (x⁴ − x)/(x³ − 5x² + 4x) dx",
+      "answer": "x²/2 + 5x + 21·ln|x − 4| + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-030",
+      "subject": "Maths",
+      "topic": "TD 5 — Rational functions",
+      "statement": "∫ (6x⁴ − 5x³ + 4x²)/(2x² − x + 1) dx",
+      "answer": "x³ − x²/2 + x/2 + (1/16)·ln(2x² − x + 1) − (3/(4√7))·arctan((4x − 1)/√7) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-031",
+      "subject": "Maths",
+      "topic": "TD 5 — Rational functions",
+      "statement": "∫ eˣ/(e²ˣ + 2eˣ + 5) dx",
+      "answer": "(1/2)·arctan((eˣ + 1)/2) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-032",
+      "subject": "Maths",
+      "topic": "TD 5 — Rational functions",
+      "statement": "∫ cos x/(sin²x + sin x + 2) dx",
+      "answer": "(2/√7)·arctan((2·sin x + 1)/√7) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-033",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals & symmetry",
+      "statement": "∫₋₅⁵ (sin x + x) dx",
+      "answer": "0 — the integrand is odd",
+      "difficulty": 2
+    },
+    {
+      "id": "td-034",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals & symmetry",
+      "statement": "∫₋₁¹ x/(1 + x²) dx",
+      "answer": "0 — the integrand is odd",
+      "difficulty": 2
+    },
+    {
+      "id": "td-035",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals & symmetry",
+      "statement": "∫₋₁¹ 2x·arctan x dx",
+      "answer": "π − 2",
+      "difficulty": 3
+    },
+    {
+      "id": "td-036",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals & symmetry",
+      "statement": "∫₋₂² x²·sin(2x)/(x² + 5) dx",
+      "answer": "0 — the integrand is odd",
+      "difficulty": 3
+    },
+    {
+      "id": "td-037",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals & symmetry",
+      "statement": "∫₀¹ eˣ/(1 + e²ˣ) dx",
+      "answer": "arctan(e) − π/4",
+      "difficulty": 3
+    },
+    {
+      "id": "td-038",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals & symmetry",
+      "statement": "∫₋₂¹ (3 + x)/√(1 + |x|) dx",
+      "answer": "6√3 + (16√2 − 36)/3",
+      "difficulty": 3
+    },
+    {
+      "id": "td-039",
+      "subject": "Maths",
+      "topic": "TD 5 — Definite integrals & symmetry",
+      "statement": "∫₀¹ x³·e²ˣ dx",
+      "answer": "(e² + 3)/8",
+      "difficulty": 3
+    },
+    {
+      "id": "td-040",
+      "subject": "Maths",
+      "topic": "TD 5 — Exam-style (chapter test)",
+      "statement": "∫ cos x/√(3 + sin x) dx",
+      "answer": "2·√(3 + sin x) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-041",
+      "subject": "Maths",
+      "topic": "TD 5 — Exam-style (chapter test)",
+      "statement": "∫ e²ˣ/√(4 + 5e²ˣ) dx",
+      "answer": "(1/5)·√(4 + 5e²ˣ) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-042",
+      "subject": "Maths",
+      "topic": "TD 5 — Exam-style (chapter test)",
+      "statement": "∫ sin x·cos x·ln(1 + cos²x) dx",
+      "answer": "(1 + cos²x)/2 − ((1 + cos²x)/2)·ln(1 + cos²x) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-043",
+      "subject": "Maths",
+      "topic": "TD 5 — Exam-style (chapter test)",
+      "statement": "∫ 6eˣ/(e²ˣ + 3eˣ + 2) dx",
+      "answer": "6·ln((eˣ + 1)/(eˣ + 2)) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-044",
+      "subject": "Maths",
+      "topic": "TD 5 — Exam-style (chapter test)",
+      "statement": "∫ (x + 1)·cos x dx",
+      "answer": "(x + 1)·sin x + cos x + C",
+      "difficulty": 2
+    },
+    {
+      "id": "td-045",
+      "subject": "Maths",
+      "topic": "TD 5 — Exam-style (chapter test)",
+      "statement": "∫ sin(3x)/⁵√(4 − cos(3x)) dx",
+      "answer": "(5/12)·(4 − cos(3x))^(4/5) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "td-046",
+      "subject": "Maths",
+      "topic": "TD 5 — Fundamental theorem",
+      "statement": "F(x) = ∫ₓ^(x²) dt/(1 + t²)³ — prove F′(1) = 1/8",
+      "answer": "F′(x) = 2x/(1 + x⁴)³ − 1/(1 + x²)³, so F′(1) = 2/8 − 1/8 = 1/8",
+      "difficulty": 3
+    },
+    {
+      "id": "td-047",
+      "subject": "Maths",
+      "topic": "TD 5 — Fundamental theorem",
+      "statement": "F(x) = ∫₀ˣ cos t/(6 + |sin t|) dt — prove whether F is even or odd",
+      "answer": "F is odd: the integrand is even, so F(−x) = −F(x)",
+      "difficulty": 3
+    },
+    {
+      "id": "td-048",
+      "subject": "Maths",
+      "topic": "TD 5 — Fundamental theorem",
+      "statement": "L(x) = x² + ∫₀ˣ t·e^(t²) dt — prove whether L is even or odd",
+      "answer": "L is even: x² is even and ∫₀ˣ t·e^(t²) dt = (e^(x²) − 1)/2 is even",
+      "difficulty": 3
+    },
+    {
+      "id": "kh-demo-06",
+      "subject": "Maths",
+      "topic": "Khôlle — demonstrations (I.6–8)",
+      "statement": "Theorem I.6 — state and prove LAGRANGE (Mean Value Theorem), lecture notes p.102. Statement must match the course; build the proof with AI, then critique and optimise it.",
+      "answer": "",
+      "difficulty": 3
+    },
+    {
+      "id": "kh-demo-07",
+      "subject": "Maths",
+      "topic": "Khôlle — demonstrations (I.6–8)",
+      "statement": "Theorem I.7 — state and prove L'HÔPITAL'S RULE, lecture notes p.104. Statement must match the course; build the proof with AI, then critique and optimise it.",
+      "answer": "",
+      "difficulty": 3
+    },
+    {
+      "id": "kh-demo-08",
+      "subject": "Maths",
+      "topic": "Khôlle — demonstrations (I.6–8)",
+      "statement": "Theorem I.8 — state and prove TORRICELLI–BARROW, lecture notes p.149. Statement must match the course; build the proof with AI, then critique and optimise it.",
+      "answer": "",
+      "difficulty": 3
+    },
+    {
+      "id": "kh-ana-a",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.a — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = x² + arctan(x)/(x − 1)",
+      "answer": "",
+      "difficulty": 2
+    },
+    {
+      "id": "kh-ana-b",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.b — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = −x² + arctan(−x)/(x + 1)",
+      "answer": "",
+      "difficulty": 2
+    },
+    {
+      "id": "kh-ana-c",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.c — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = x³·e^(−|x/(x+1)|)",
+      "answer": "",
+      "difficulty": 2
+    },
+    {
+      "id": "kh-ana-d",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.d — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = (x + 1)³·e^(−|(x+1)/x|)",
+      "answer": "",
+      "difficulty": 2
+    },
+    {
+      "id": "kh-ana-e",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.e — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = arcsin(3x) − 3·ln(1 + x)",
+      "answer": "",
+      "difficulty": 2
+    },
+    {
+      "id": "kh-ana-f",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.f — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = arcsin(5x) − 5·ln(1 + x)",
+      "answer": "",
+      "difficulty": 2
+    },
+    {
+      "id": "kh-ana-g",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.g — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = 2·√|x − 3| + 5·ln|x − 3|",
+      "answer": "",
+      "difficulty": 3
+    },
+    {
+      "id": "kh-ana-h",
+      "subject": "Maths",
+      "topic": "Khôlle — function analyses (II)",
+      "statement": "Khôlle II.h — Full study of f (domain, continuity, discontinuities, asymptotes, differentiability, monotonicity, extrema), exactly as asked on the kholle sheet. Formula (check your sheet): f(x) = 4·√|x + 2| + 7·ln|x + 2|",
+      "answer": "",
+      "difficulty": 3
+    },
     {
       "id": "int-001",
       "subject": "Maths",

@@ -87,6 +87,9 @@ function load() {
     (seed.plans || []).forEach(p => {
       if (!havePlans.has(p.id)) stored.plans.push(JSON.parse(JSON.stringify(p)));
     });
+    if (Array.isArray(seed.removedPlans)) {
+      stored.plans = stored.plans.filter(p => !seed.removedPlans.includes(p.id));
+    }
     stored.seedVersion = seed.seedVersion;
   }
   stored.settings = Object.assign(
@@ -135,9 +138,17 @@ function exercisePool(subject) {
 }
 
 function generatePlan(opts) {
-  const pool = exercisePool(opts.subject);
+  const pool = data.exercises.filter(x =>
+    x.subject === opts.subject &&
+    !x.done &&
+    (!opts.topics || !opts.topics.length || opts.topics.includes(x.topic)));
   const assignments = [];
   const plannedSoFar = () => assignments.reduce((n, a) => n + a.exerciseIds.length, 0);
+  const perDay = ds => {
+    const ov = opts.dayOverrides;
+    const dow = parseDate(ds).getDay();
+    return (ov && ov[dow] != null) ? ov[dow] : opts.perSession;
+  };
   let d = opts.startDate;
   while (d < opts.testDate && plannedSoFar() < pool.length) {
     const slots = freeSlots(d).sort((a, b) =>
@@ -148,7 +159,7 @@ function generatePlan(opts) {
         date: d,
         start: s.start,
         end: s.end,
-        exerciseIds: pool.slice(plannedSoFar(), plannedSoFar() + opts.perSession).map(x => x.id)
+        exerciseIds: pool.slice(plannedSoFar(), plannedSoFar() + perDay(d)).map(x => x.id)
       });
     }
     d = addDays(d, 1);
@@ -492,6 +503,8 @@ function regeneratePlan(p) {
     goal: p.goal,
     testDate: p.testDate,
     perSession: p.perSession,
+    dayOverrides: p.dayOverrides || null,
+    topics: p.topics || null,
     startDate: p.startDate < todayStr() ? todayStr() : p.startDate
   });
   p.assignments = np.assignments;
@@ -518,6 +531,8 @@ function planCard(p) {
         h("div", { class: "ex-meta" },
           h("span", { class: "chip" }, p.subject),
           h("span", { class: "chip muted" }, "until " + shortDate(p.testDate)),
+          p.dayOverrides ? h("span", { class: "chip muted" },
+            p.perSession + "/day · Fri/WE " + (p.dayOverrides["5"] != null ? p.dayOverrides["5"] : p.perSession)) : null,
           h("span", { class: "muted small" }, left >= 0 ? left + " days left" : "past"),
           h("span", { class: "muted small" }, prog.done + "/" + prog.total + " done"))),
       h("div", { class: "btns" },
@@ -547,8 +562,9 @@ function submitPlan(e) {
   const per = Math.max(1, Number(g("p-per")) || 5);
   if (!testDate) { alert("Pick a test / target date."); return; }
   if (testDate < start) { alert("The test date must be after the start date."); return; }
-  if (!exercisePool(subject).length) { alert("No exercises left for " + subject + " in the bank. Add some in Exercises."); return; }
-  data.plans.push(generatePlan({ subject, goal, testDate, perSession: per, startDate: start }));
+  const perWe = Number(g("p-per-we")) || 0;
+  const dayOverrides = perWe > 0 ? { "5": perWe, "6": perWe, "0": perWe } : null;
+  data.plans.push(generatePlan({ subject, goal, testDate, perSession: per, dayOverrides, topics: null, startDate: start }));
   save();
   render();
 }
@@ -564,7 +580,8 @@ function renderRevision(root) {
       h("label", {}, "Subject", h("input", { id: "p-subject", list: "subjects-p", placeholder: "Maths" })),
       h("label", {}, "Goal (e.g. Integrals test)", h("input", { id: "p-goal", placeholder: "Integrals test" })),
       h("label", {}, "Test / target date", h("input", { id: "p-date", type: "date" })),
-      h("label", {}, "Exercises per session", h("input", { id: "p-per", type: "number", min: "1", value: "5" }))),
+      h("label", {}, "Exercises per session", h("input", { id: "p-per", type: "number", min: "1", value: "5" })),
+      h("label", {}, "Friday + weekend per session (optional)", h("input", { id: "p-per-we", type: "number", min: "1", placeholder: "same" }))),
     h("label", {}, "Start date", h("input", { id: "p-start", type: "date", value: todayStr() })),
     h("div", { class: "btns" }, h("button", { class: "btn", type: "submit" }, "Generate plan")),
     h("datalist", { id: "subjects-p" }, allSubjects().map(s => h("option", { value: s })))));
