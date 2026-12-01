@@ -1,37 +1,34 @@
 # MyPlanner
 
-A personal day planner + revision scheduler that runs on your computer. No installation needed.
+A personal day planner + revision scheduler. Runs as a **website** — open it in any browser, on computer or phone.
 
-## Install on Windows
+## Use it
 
-1. On GitHub, click the green **Code** button → **Download ZIP**.
-2. Unzip it anywhere (e.g. `Documents\MyPlanner`).
-3. Double-click **`Start MyPlanner.bat`**.
+Open: **https://dobermannlovers.github.io/myplanner/**
 
-That opens MyPlanner in its own window (like a normal desktop app — no address bar, no tabs). To pin it to your taskbar: while it's open, right-click its taskbar icon → **Pin to taskbar**.
+Bookmark it or add it to your phone's home screen. Your data is saved in the browser automatically — nothing to install.
 
-Requires Chrome or Edge (Edge is already on every Windows PC).
+**Getting updates:** when the planner is updated, just refresh the page (or close and reopen the tab). Your saved data is kept.
+
+**Moving devices/browsers:** use *Settings → Export backup* on the old one, then *Import backup* on the new one.
 
 ## What it does
 
-- **Today** — your classes, upcoming tests/deadlines, and today's revision exercises with checkboxes.
+- **Today** — your classes (from your Efrei calendar, with rooms), upcoming tests/deadlines, and today's revision exercises with checkboxes.
 - **Week** — full week view with classes, revision sessions, and events.
-- **Timetable** — your real class schedule from your Efrei calendar (dated sessions with rooms), plus any weekly classes you add yourself. Free slots for revision are computed from all of these.
-- **Exercises** — your exercise bank. Ships with 39 starter integral exercises (by topic: substitution, by parts, partial fractions, trig, definite integrals, mixed). Tick them off when solved, or add your own.
-- **Revision plan** — pick a subject, a test date, and exercises per session. It spreads the exercises over your free slots between now and the test, and warns you if everything doesn't fit.
-- **Tests & deadlines** — anything with a date.
+- **Timetable** — your real dated schedule from your Efrei calendar (including DE/CE exams), plus any weekly classes you add yourself. Revision free slots are computed from all of these.
+- **Exercises** — your exercise bank. Ships with 39 integral exercises by topic. Tick them off when solved, or add your own.
+- **Revision plan** — pick a subject, a test date, and exercises per session. One session per day in your longest free slot, finishing before the exam.
+- **Tests & deadlines** — every DE/CE exam detected in your calendar, plus anything you add.
 - **Settings** — study hours (weekday and weekend windows), backup export/import.
 
-## Your data
+## Notes
 
-Everything is stored locally on your computer (browser storage). It survives app updates. Use **Settings → Export backup** regularly if the data matters to you.
-
-## Updating
-
-When you ask for changes (new exercises, new features, loading your timetable), the app is updated in this repo. To get the update: download the ZIP again and replace your folder. Your saved data is kept.
+- Data lives in the browser's local storage on the device you use — export a backup regularly if it matters.
+- This repo is public: it contains your school calendar and the exercise bank, but **never** your personal progress data.
 
 ## Files
 
 - `index.html`, `style.css`, `app.js` — the app
-- `data/default-data.js` — starter data (exercise bank); new starter exercises are merged into your local data automatically on update
-- `Start MyPlanner.bat` — Windows launcher
+- `data/default-data.js` — starter data (calendar, exams, exercise bank); new content is merged into your local data automatically on update
+- `Start MyPlanner.bat` — optional Windows launcher for offline use (unzip the repo and double-click it)
