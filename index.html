@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyPlanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">◆</span> MyPlanner</div>
+    <nav>
+      <button class="nav-btn active" data-view="today">📅 Today</button>
+      <button class="nav-btn" data-view="week">🗓️ Week</button>
+      <button class="nav-btn" data-view="timetable">🏫 Timetable</button>
+      <button class="nav-btn" data-view="exercises">✏️ Exercises</button>
+      <button class="nav-btn" data-view="revision">🎯 Revision plan</button>
+      <button class="nav-btn" data-view="events">📌 Tests &amp; deadlines</button>
+      <button class="nav-btn" data-view="settings">⚙️ Settings</button>
+    </nav>
+    <div class="sidebar-foot">v1 · data stays on this computer</div>
+  </aside>
+  <main id="view" class="view"></main>
+</div>
+<script src="data/default-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
