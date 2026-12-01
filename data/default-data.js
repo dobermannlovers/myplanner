@@ -1,5 +1,5 @@
 window.DEFAULT_DATA = {
-  "seedVersion": 2,
+  "seedVersion": 3,
   "settings": {
     "weekdayStart": "17:00",
     "weekdayEnd": "21:30",
@@ -9,326 +9,311 @@ window.DEFAULT_DATA = {
   "timetable": [],
   "events": [
     {
-      "id": "ics-e994a5b1-514c-4379-88ad-9356f6a42747",
+      "id": "ev-6b800ec0-fea6-4709-b1e0-04b8af8da82b",
+      "title": "Programming in Python (CE)",
+      "type": "test",
+      "date": "2026-11-26",
+      "subject": "Programming in Python"
+    },
+    {
+      "id": "ev-4fcec86b-a857-493d-8b67-f180c755a713",
+      "title": "General Algebra (DE)",
+      "type": "test",
+      "date": "2026-12-12",
+      "subject": "General Algebra"
+    },
+    {
+      "id": "ev-8d72ef12-2032-4769-89d3-dc3382d93843",
+      "title": "Analyse argumentative et communication orale (DE)",
+      "type": "test",
+      "date": "2026-12-12",
+      "subject": "Analyse argumentative et communication orale"
+    },
+    {
+      "id": "ev-6463bd66-c73e-41c7-9158-28c0f3a689cf",
+      "title": "Calculus 1 (DE)",
+      "type": "test",
+      "date": "2026-12-14",
+      "subject": "Calculus 1"
+    },
+    {
+      "id": "ev-030c2273-da9d-49ce-a22d-b20d35fc2595",
+      "title": "General Electricity (DE)",
+      "type": "test",
+      "date": "2026-12-18",
+      "subject": "General Electricity"
+    },
+    {
+      "id": "ev-a04028d5-a0a6-4ca2-8e3c-9d1b65c2dc82",
+      "title": "Programming in Python (DE)",
+      "type": "test",
+      "date": "2027-01-09",
+      "subject": "Programming in Python"
+    },
+    {
+      "id": "ev-30ba5885-88a6-4679-bc60-5212d9f31726",
+      "title": "General Physics (DE)",
+      "type": "test",
+      "date": "2027-01-09",
+      "subject": "General Physics"
+    },
+    {
+      "id": "ev-dbaeca60-81b1-4c79-ba81-cdda0c6e22fd",
+      "title": "English 1 - Technology and Society (DE)",
+      "type": "test",
+      "date": "2027-01-09",
+      "subject": "English 1 - Technology and Society"
+    },
+    {
+      "id": "ev-b586bb47-ab13-4f86-a61c-bbf7affd24cb",
+      "title": "Linear Algebra (CE)",
+      "type": "test",
+      "date": "2027-02-27",
+      "subject": "Linear Algebra"
+    },
+    {
+      "id": "ev-29a52688-e977-43f6-b659-92e22af4fe74",
+      "title": "Digital Information (CE)",
+      "type": "test",
+      "date": "2027-02-27",
+      "subject": "Digital Information"
+    },
+    {
+      "id": "ev-e72dc361-9f0b-4ba0-af3a-377dc8ea2fe8",
+      "title": "Calculus 2 (CE)",
+      "type": "test",
+      "date": "2027-03-05",
+      "subject": "Calculus 2"
+    },
+    {
+      "id": "ev-4d849e8b-8466-49ce-85b3-6ed5d4794085",
+      "title": "La tolérance - Essai et écriture créative (CE)",
+      "type": "test",
+      "date": "2027-03-12",
+      "subject": "La tolérance - Essai et écriture créative"
+    },
+    {
+      "id": "ev-189bb3d4-c5bd-444b-b0c0-5272861d6d52",
+      "title": "English 2 - Issues in the English Speaking World (CE)",
+      "type": "test",
+      "date": "2027-03-12",
+      "subject": "English 2 - Issues in the English Speaking World"
+    },
+    {
+      "id": "ev-e994a5b1-514c-4379-88ad-9356f6a42747",
       "title": "Toeic blanc",
       "type": "test",
       "date": "2027-03-13",
       "subject": "English"
+    },
+    {
+      "id": "ev-d32074ba-f407-487c-a172-eaa59cf0457f",
+      "title": "Histoire des Sciences (CE)",
+      "type": "test",
+      "date": "2027-03-13",
+      "subject": "Histoire des Sciences"
+    },
+    {
+      "id": "ev-e5b513dc-b372-40ce-8d8b-52d08fa5e14e",
+      "title": "From the system to the function (CE)",
+      "type": "test",
+      "date": "2027-03-13",
+      "subject": "From the system to the function"
+    },
+    {
+      "id": "ev-c5d50dd9-b01f-4397-bb2d-878720baa624",
+      "title": "Data Structures and Programming 1 (CE)",
+      "type": "test",
+      "date": "2027-04-03",
+      "subject": "Data Structures and Programming 1"
+    },
+    {
+      "id": "ev-a54944e9-5044-4176-99aa-5a1fb85134b4",
+      "title": "From the Atom to the Microchip (CE)",
+      "type": "test",
+      "date": "2027-04-29",
+      "subject": "From the Atom to the Microchip"
+    },
+    {
+      "id": "ev-7c0bf283-e42a-4117-8055-445aef564371",
+      "title": "La tolérance - Essai et écriture créative (DE)",
+      "type": "test",
+      "date": "2027-05-15",
+      "subject": "La tolérance - Essai et écriture créative"
+    },
+    {
+      "id": "ev-3f907a51-c35d-4e01-b0c1-82884e9db280",
+      "title": "From the system to the function (DE)",
+      "type": "test",
+      "date": "2027-05-15",
+      "subject": "From the system to the function"
+    },
+    {
+      "id": "ev-286a858d-ce65-4ed9-9247-dba93b5b02af",
+      "title": "English 2 - Issues in the English Speaking World (DE)",
+      "type": "test",
+      "date": "2027-05-15",
+      "subject": "English 2 - Issues in the English Speaking World"
+    },
+    {
+      "id": "ev-099377af-267b-4c54-89b3-2f024fd18495",
+      "title": "Calculus 2 (DE)",
+      "type": "test",
+      "date": "2027-05-22",
+      "subject": "Calculus 2"
+    },
+    {
+      "id": "ev-64f7291c-79c4-46e7-bbd1-4a66d7426782",
+      "title": "Digital Information (DE)",
+      "type": "test",
+      "date": "2027-05-22",
+      "subject": "Digital Information"
+    },
+    {
+      "id": "ev-79b79820-1516-4b56-b41a-3cdf9223b528",
+      "title": "From the Atom to the Microchip (DE)",
+      "type": "test",
+      "date": "2027-05-25",
+      "subject": "From the Atom to the Microchip"
+    },
+    {
+      "id": "ev-a8a52dab-3322-4734-9114-a3d6a516f422",
+      "title": "Data Structures and Programming 1 (DE)",
+      "type": "test",
+      "date": "2027-05-26",
+      "subject": "Data Structures and Programming 1"
+    },
+    {
+      "id": "ev-2d8601da-0c0e-41e4-a794-aeb8cccc7730",
+      "title": "Complexity (DE)",
+      "type": "test",
+      "date": "2027-05-28",
+      "subject": "Complexity"
     }
   ],
-  "plans": [],
-  "exercises": [
+  "plans": [
     {
-      "id": "int-001",
+      "id": "plan-calc1-de",
       "subject": "Maths",
-      "topic": "Basic antiderivatives",
-      "statement": "∫ x³ dx",
-      "answer": "x⁴/4 + C",
-      "difficulty": 1
-    },
-    {
-      "id": "int-002",
-      "subject": "Maths",
-      "topic": "Basic antiderivatives",
-      "statement": "∫ (3x² − 4x + 1) dx",
-      "answer": "x³ − 2x² + x + C",
-      "difficulty": 1
-    },
-    {
-      "id": "int-003",
-      "subject": "Maths",
-      "topic": "Basic antiderivatives",
-      "statement": "∫ 1/x² dx",
-      "answer": "−1/x + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-004",
-      "subject": "Maths",
-      "topic": "Basic antiderivatives",
-      "statement": "∫ √x dx",
-      "answer": "(2/3)·x^(3/2) + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-005",
-      "subject": "Maths",
-      "topic": "Basic antiderivatives",
-      "statement": "∫ (2eˣ + 3) dx",
-      "answer": "2eˣ + 3x + C",
-      "difficulty": 1
-    },
-    {
-      "id": "int-006",
-      "subject": "Maths",
-      "topic": "Basic antiderivatives",
-      "statement": "∫ (cos x − sin x) dx",
-      "answer": "sin x + cos x + C",
-      "difficulty": 1
-    },
-    {
-      "id": "int-007",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ 2x·(x² + 1)⁴ dx",
-      "answer": "(x² + 1)⁵/5 + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-008",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ cos(3x) dx",
-      "answer": "(1/3)·sin(3x) + C",
-      "difficulty": 1
-    },
-    {
-      "id": "int-009",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ x·e^(x²) dx",
-      "answer": "(1/2)·e^(x²) + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-010",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ (ln x)/x dx",
-      "answer": "(ln x)²/2 + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-011",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ x/(x² + 1) dx",
-      "answer": "(1/2)·ln(x² + 1) + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-012",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ sin x·cos x dx",
-      "answer": "(1/2)·sin²x + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-013",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ (2x + 3)/(x² + 3x + 5) dx",
-      "answer": "ln(x² + 3x + 5) + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-014",
-      "subject": "Maths",
-      "topic": "Substitution",
-      "statement": "∫ eˣ/(1 + eˣ) dx",
-      "answer": "ln(1 + eˣ) + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-015",
-      "subject": "Maths",
-      "topic": "Integration by parts",
-      "statement": "∫ x·eˣ dx",
-      "answer": "(x − 1)·eˣ + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-016",
-      "subject": "Maths",
-      "topic": "Integration by parts",
-      "statement": "∫ x·cos x dx",
-      "answer": "x·sin x + cos x + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-017",
-      "subject": "Maths",
-      "topic": "Integration by parts",
-      "statement": "∫ ln x dx",
-      "answer": "x·ln x − x + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-018",
-      "subject": "Maths",
-      "topic": "Integration by parts",
-      "statement": "∫ x²·ln x dx",
-      "answer": "(x³/3)·ln x − x³/9 + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-019",
-      "subject": "Maths",
-      "topic": "Integration by parts",
-      "statement": "∫ x·sin x dx",
-      "answer": "−x·cos x + sin x + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-020",
-      "subject": "Maths",
-      "topic": "Integration by parts",
-      "statement": "∫ arctan x dx",
-      "answer": "x·arctan x − (1/2)·ln(1 + x²) + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-021",
-      "subject": "Maths",
-      "topic": "Partial fractions",
-      "statement": "∫ 1/(x² − 1) dx",
-      "answer": "(1/2)·ln|(x − 1)/(x + 1)| + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-022",
-      "subject": "Maths",
-      "topic": "Partial fractions",
-      "statement": "∫ (x + 3)/(x + 1) dx",
-      "answer": "x + 2·ln|x + 1| + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-023",
-      "subject": "Maths",
-      "topic": "Partial fractions",
-      "statement": "∫ (2x + 1)/(x² + x) dx",
-      "answer": "ln|x² + x| + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-024",
-      "subject": "Maths",
-      "topic": "Partial fractions",
-      "statement": "∫ 1/(x(x + 1)) dx",
-      "answer": "ln|x/(x + 1)| + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-025",
-      "subject": "Maths",
-      "topic": "Partial fractions",
-      "statement": "∫ (3x + 5)/((x + 1)(x + 2)) dx",
-      "answer": "2·ln|x + 1| + ln|x + 2| + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-026",
-      "subject": "Maths",
-      "topic": "Trigonometric integrals",
-      "statement": "∫ sin²x dx",
-      "answer": "x/2 − sin(2x)/4 + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-027",
-      "subject": "Maths",
-      "topic": "Trigonometric integrals",
-      "statement": "∫ cos²x dx",
-      "answer": "x/2 + sin(2x)/4 + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-028",
-      "subject": "Maths",
-      "topic": "Trigonometric integrals",
-      "statement": "∫ tan x dx",
-      "answer": "−ln|cos x| + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-029",
-      "subject": "Maths",
-      "topic": "Trigonometric integrals",
-      "statement": "∫ sin³x·cos x dx",
-      "answer": "sin⁴x/4 + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-030",
-      "subject": "Maths",
-      "topic": "Definite integrals & area",
-      "statement": "∫₀¹ x² dx",
-      "answer": "1/3",
-      "difficulty": 1
-    },
-    {
-      "id": "int-031",
-      "subject": "Maths",
-      "topic": "Definite integrals & area",
-      "statement": "∫₀^π sin x dx",
-      "answer": "2",
-      "difficulty": 1
-    },
-    {
-      "id": "int-032",
-      "subject": "Maths",
-      "topic": "Definite integrals & area",
-      "statement": "∫₁^e (1/x) dx",
-      "answer": "1",
-      "difficulty": 1
-    },
-    {
-      "id": "int-033",
-      "subject": "Maths",
-      "topic": "Definite integrals & area",
-      "statement": "∫₀² x³ dx",
-      "answer": "4",
-      "difficulty": 1
-    },
-    {
-      "id": "int-034",
-      "subject": "Maths",
-      "topic": "Definite integrals & area",
-      "statement": "Area between y = x² and y = x on [0, 1]",
-      "answer": "1/6",
-      "difficulty": 3
-    },
-    {
-      "id": "int-035",
-      "subject": "Maths",
-      "topic": "Mixed — choose the method",
-      "statement": "∫ x/(x + 1) dx",
-      "answer": "x − ln|x + 1| + C",
-      "difficulty": 2
-    },
-    {
-      "id": "int-036",
-      "subject": "Maths",
-      "topic": "Mixed — choose the method",
-      "statement": "∫ eˣ·sin x dx",
-      "answer": "(eˣ·(sin x − cos x))/2 + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-037",
-      "subject": "Maths",
-      "topic": "Mixed — choose the method",
-      "statement": "∫ x·√(x + 1) dx",
-      "answer": "(2/5)·(x + 1)^(5/2) − (2/3)·(x + 1)^(3/2) + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-038",
-      "subject": "Maths",
-      "topic": "Mixed — choose the method",
-      "statement": "∫ 1/(x² + 2x + 2) dx",
-      "answer": "arctan(x + 1) + C",
-      "difficulty": 3
-    },
-    {
-      "id": "int-039",
-      "subject": "Maths",
-      "topic": "Mixed — choose the method",
-      "statement": "∫ (ln x)/x² dx",
-      "answer": "−(ln x)/x − 1/x + C",
-      "difficulty": 3
+      "goal": "Calculus 1 — Integrals DE (Mon Dec 14, 08:00, B009)",
+      "testDate": "2026-12-14",
+      "perSession": 4,
+      "startDate": "2026-12-02",
+      "assignments": [
+        {
+          "date": "2026-12-02",
+          "start": "19:10",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-001",
+            "int-002",
+            "int-003",
+            "int-004"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "start": "19:20",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-005",
+            "int-006",
+            "int-007",
+            "int-008"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "start": "17:00",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-009",
+            "int-010",
+            "int-011",
+            "int-012"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "18:00",
+          "exerciseIds": [
+            "int-013",
+            "int-014",
+            "int-015",
+            "int-016"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": "18:00",
+          "exerciseIds": [
+            "int-017",
+            "int-018",
+            "int-019",
+            "int-020"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "start": "19:10",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-021",
+            "int-022",
+            "int-023",
+            "int-024"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "start": "17:00",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-025",
+            "int-026",
+            "int-027",
+            "int-028"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "start": "18:10",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-029",
+            "int-030",
+            "int-031",
+            "int-032"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "start": "19:20",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-033",
+            "int-034",
+            "int-035",
+            "int-036"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "start": "17:00",
+          "end": "21:30",
+          "exerciseIds": [
+            "int-037",
+            "int-038",
+            "int-039"
+          ]
+        }
+      ],
+      "planned": 39,
+      "total": 39,
+      "active": true,
+      "createdAt": 1764600000000
     }
   ],
   "schedule": [
@@ -383,7 +368,7 @@ window.DEFAULT_DATA = {
       "start": "10:20",
       "end": "11:15",
       "subject": "Programming in Python",
-      "label": "Programming in Python",
+      "label": "Programming in Python — CE (exam)",
       "room": "BB010"
     },
     {
@@ -644,7 +629,7 @@ window.DEFAULT_DATA = {
       "start": "08:00",
       "end": "09:50",
       "subject": "General Algebra",
-      "label": "General Algebra",
+      "label": "General Algebra — DE (exam)",
       "room": "HH217"
     },
     {
@@ -653,7 +638,7 @@ window.DEFAULT_DATA = {
       "start": "10:20",
       "end": "12:10",
       "subject": "Analyse argumentative et communication orale",
-      "label": "Analyse argumentative et communication orale",
+      "label": "Analyse argumentative et communication orale — DE (exam)",
       "room": "HH217"
     },
     {
@@ -662,7 +647,7 @@ window.DEFAULT_DATA = {
       "start": "08:00",
       "end": "09:50",
       "subject": "Calculus 1",
-      "label": "Calculus 1",
+      "label": "Calculus 1 — DE (exam)",
       "room": "BB009"
     },
     {
@@ -707,7 +692,7 @@ window.DEFAULT_DATA = {
       "start": "16:00",
       "end": "17:50",
       "subject": "General Electricity",
-      "label": "General Electricity",
+      "label": "General Electricity — DE (exam)",
       "room": "AA202"
     },
     {
@@ -761,7 +746,7 @@ window.DEFAULT_DATA = {
       "start": "08:00",
       "end": "09:50",
       "subject": "Programming in Python",
-      "label": "Programming in Python",
+      "label": "Programming in Python — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -770,7 +755,7 @@ window.DEFAULT_DATA = {
       "start": "10:20",
       "end": "12:10",
       "subject": "General Physics",
-      "label": "General Physics",
+      "label": "General Physics — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -779,7 +764,7 @@ window.DEFAULT_DATA = {
       "start": "14:00",
       "end": "15:50",
       "subject": "English 1 - Technology and Society",
-      "label": "English 1 - Technology and Society",
+      "label": "English 1 - Technology and Society — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1391,7 +1376,7 @@ window.DEFAULT_DATA = {
       "start": "08:00",
       "end": "08:55",
       "subject": "Linear Algebra",
-      "label": "Linear Algebra",
+      "label": "Linear Algebra — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1400,7 +1385,7 @@ window.DEFAULT_DATA = {
       "start": "09:10",
       "end": "10:05",
       "subject": "Digital Information",
-      "label": "Digital Information",
+      "label": "Digital Information — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1508,7 +1493,7 @@ window.DEFAULT_DATA = {
       "start": "15:00",
       "end": "15:55",
       "subject": "Calculus 2",
-      "label": "Calculus 2",
+      "label": "Calculus 2 — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1598,7 +1583,7 @@ window.DEFAULT_DATA = {
       "start": "15:00",
       "end": "15:55",
       "subject": "La tolérance - Essai et écriture créative",
-      "label": "La tolérance - Essai et écriture créative",
+      "label": "La tolérance - Essai et écriture créative — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1607,7 +1592,7 @@ window.DEFAULT_DATA = {
       "start": "16:10",
       "end": "17:05",
       "subject": "English 2 - Issues in the English Speaking World",
-      "label": "English 2 - Issues in the English Speaking World",
+      "label": "English 2 - Issues in the English Speaking World — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1616,7 +1601,7 @@ window.DEFAULT_DATA = {
       "start": "13:50",
       "end": "14:45",
       "subject": "Histoire des Sciences",
-      "label": "Histoire des Sciences",
+      "label": "Histoire des Sciences — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1625,7 +1610,7 @@ window.DEFAULT_DATA = {
       "start": "15:00",
       "end": "15:55",
       "subject": "From the system to the function",
-      "label": "From the system to the function",
+      "label": "From the system to the function — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -1904,7 +1889,7 @@ window.DEFAULT_DATA = {
       "start": "08:00",
       "end": "08:55",
       "subject": "Data Structures and Programming 1",
-      "label": "Data Structures and Programming 1",
+      "label": "Data Structures and Programming 1 — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2147,7 +2132,7 @@ window.DEFAULT_DATA = {
       "start": "11:30",
       "end": "12:25",
       "subject": "From the Atom to the Microchip",
-      "label": "From the Atom to the Microchip",
+      "label": "From the Atom to the Microchip — CE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2354,7 +2339,7 @@ window.DEFAULT_DATA = {
       "start": "08:00",
       "end": "09:50",
       "subject": "La tolérance - Essai et écriture créative",
-      "label": "La tolérance - Essai et écriture créative",
+      "label": "La tolérance - Essai et écriture créative — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2363,7 +2348,7 @@ window.DEFAULT_DATA = {
       "start": "10:20",
       "end": "12:10",
       "subject": "From the system to the function",
-      "label": "From the system to the function",
+      "label": "From the system to the function — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2372,7 +2357,7 @@ window.DEFAULT_DATA = {
       "start": "13:50",
       "end": "15:40",
       "subject": "English 2 - Issues in the English Speaking World",
-      "label": "English 2 - Issues in the English Speaking World",
+      "label": "English 2 - Issues in the English Speaking World — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2453,7 +2438,7 @@ window.DEFAULT_DATA = {
       "start": "13:50",
       "end": "15:40",
       "subject": "Calculus 2",
-      "label": "Calculus 2",
+      "label": "Calculus 2 — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2462,7 +2447,7 @@ window.DEFAULT_DATA = {
       "start": "16:10",
       "end": "18:00",
       "subject": "Digital Information",
-      "label": "Digital Information",
+      "label": "Digital Information — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2489,7 +2474,7 @@ window.DEFAULT_DATA = {
       "start": "13:50",
       "end": "15:40",
       "subject": "From the Atom to the Microchip",
-      "label": "From the Atom to the Microchip",
+      "label": "From the Atom to the Microchip — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2498,7 +2483,7 @@ window.DEFAULT_DATA = {
       "start": "08:00",
       "end": "09:50",
       "subject": "Data Structures and Programming 1",
-      "label": "Data Structures and Programming 1",
+      "label": "Data Structures and Programming 1 — DE (exam)",
       "room": "Salles multiples"
     },
     {
@@ -2507,8 +2492,322 @@ window.DEFAULT_DATA = {
       "start": "10:20",
       "end": "11:15",
       "subject": "Complexity",
-      "label": "Complexity",
+      "label": "Complexity — DE (exam)",
       "room": "Salles multiples"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "int-001",
+      "subject": "Maths",
+      "topic": "Basic antiderivatives",
+      "statement": "∫ x³ dx",
+      "answer": "x⁴/4 + C",
+      "difficulty": 1
+    },
+    {
+      "id": "int-002",
+      "subject": "Maths",
+      "topic": "Basic antiderivatives",
+      "statement": "∫ (3x² − 4x + 1) dx",
+      "answer": "x³ − 2x² + x + C",
+      "difficulty": 1
+    },
+    {
+      "id": "int-003",
+      "subject": "Maths",
+      "topic": "Basic antiderivatives",
+      "statement": "∫ 1/x² dx",
+      "answer": "−1/x + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-004",
+      "subject": "Maths",
+      "topic": "Basic antiderivatives",
+      "statement": "∫ √x dx",
+      "answer": "(2/3)·x^(3/2) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-005",
+      "subject": "Maths",
+      "topic": "Basic antiderivatives",
+      "statement": "∫ (2eˣ + 3) dx",
+      "answer": "2eˣ + 3x + C",
+      "difficulty": 1
+    },
+    {
+      "id": "int-006",
+      "subject": "Maths",
+      "topic": "Basic antiderivatives",
+      "statement": "∫ (cos x − sin x) dx",
+      "answer": "sin x + cos x + C",
+      "difficulty": 1
+    },
+    {
+      "id": "int-007",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ 2x·(x² + 1)⁴ dx",
+      "answer": "(x² + 1)⁵/5 + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-008",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ cos(3x) dx",
+      "answer": "(1/3)·sin(3x) + C",
+      "difficulty": 1
+    },
+    {
+      "id": "int-009",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ x·e^(x²) dx",
+      "answer": "(1/2)·e^(x²) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-010",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ (ln x)/x dx",
+      "answer": "(ln x)²/2 + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-011",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ x/(x² + 1) dx",
+      "answer": "(1/2)·ln(x² + 1) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-012",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ sin x·cos x dx",
+      "answer": "(1/2)·sin²x + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-013",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ (2x + 3)/(x² + 3x + 5) dx",
+      "answer": "ln(x² + 3x + 5) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-014",
+      "subject": "Maths",
+      "topic": "Substitution",
+      "statement": "∫ eˣ/(1 + eˣ) dx",
+      "answer": "ln(1 + eˣ) + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-015",
+      "subject": "Maths",
+      "topic": "Integration by parts",
+      "statement": "∫ x·eˣ dx",
+      "answer": "(x − 1)·eˣ + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-016",
+      "subject": "Maths",
+      "topic": "Integration by parts",
+      "statement": "∫ x·cos x dx",
+      "answer": "x·sin x + cos x + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-017",
+      "subject": "Maths",
+      "topic": "Integration by parts",
+      "statement": "∫ ln x dx",
+      "answer": "x·ln x − x + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-018",
+      "subject": "Maths",
+      "topic": "Integration by parts",
+      "statement": "∫ x²·ln x dx",
+      "answer": "(x³/3)·ln x − x³/9 + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-019",
+      "subject": "Maths",
+      "topic": "Integration by parts",
+      "statement": "∫ x·sin x dx",
+      "answer": "−x·cos x + sin x + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-020",
+      "subject": "Maths",
+      "topic": "Integration by parts",
+      "statement": "∫ arctan x dx",
+      "answer": "x·arctan x − (1/2)·ln(1 + x²) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-021",
+      "subject": "Maths",
+      "topic": "Partial fractions",
+      "statement": "∫ 1/(x² − 1) dx",
+      "answer": "(1/2)·ln|(x − 1)/(x + 1)| + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-022",
+      "subject": "Maths",
+      "topic": "Partial fractions",
+      "statement": "∫ (x + 3)/(x + 1) dx",
+      "answer": "x + 2·ln|x + 1| + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-023",
+      "subject": "Maths",
+      "topic": "Partial fractions",
+      "statement": "∫ (2x + 1)/(x² + x) dx",
+      "answer": "ln|x² + x| + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-024",
+      "subject": "Maths",
+      "topic": "Partial fractions",
+      "statement": "∫ 1/(x(x + 1)) dx",
+      "answer": "ln|x/(x + 1)| + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-025",
+      "subject": "Maths",
+      "topic": "Partial fractions",
+      "statement": "∫ (3x + 5)/((x + 1)(x + 2)) dx",
+      "answer": "2·ln|x + 1| + ln|x + 2| + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-026",
+      "subject": "Maths",
+      "topic": "Trigonometric integrals",
+      "statement": "∫ sin²x dx",
+      "answer": "x/2 − sin(2x)/4 + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-027",
+      "subject": "Maths",
+      "topic": "Trigonometric integrals",
+      "statement": "∫ cos²x dx",
+      "answer": "x/2 + sin(2x)/4 + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-028",
+      "subject": "Maths",
+      "topic": "Trigonometric integrals",
+      "statement": "∫ tan x dx",
+      "answer": "−ln|cos x| + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-029",
+      "subject": "Maths",
+      "topic": "Trigonometric integrals",
+      "statement": "∫ sin³x·cos x dx",
+      "answer": "sin⁴x/4 + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-030",
+      "subject": "Maths",
+      "topic": "Definite integrals & area",
+      "statement": "∫₀¹ x² dx",
+      "answer": "1/3",
+      "difficulty": 1
+    },
+    {
+      "id": "int-031",
+      "subject": "Maths",
+      "topic": "Definite integrals & area",
+      "statement": "∫₀^π sin x dx",
+      "answer": "2",
+      "difficulty": 1
+    },
+    {
+      "id": "int-032",
+      "subject": "Maths",
+      "topic": "Definite integrals & area",
+      "statement": "∫₁^e (1/x) dx",
+      "answer": "1",
+      "difficulty": 1
+    },
+    {
+      "id": "int-033",
+      "subject": "Maths",
+      "topic": "Definite integrals & area",
+      "statement": "∫₀² x³ dx",
+      "answer": "4",
+      "difficulty": 1
+    },
+    {
+      "id": "int-034",
+      "subject": "Maths",
+      "topic": "Definite integrals & area",
+      "statement": "Area between y = x² and y = x on [0, 1]",
+      "answer": "1/6",
+      "difficulty": 3
+    },
+    {
+      "id": "int-035",
+      "subject": "Maths",
+      "topic": "Mixed — choose the method",
+      "statement": "∫ x/(x + 1) dx",
+      "answer": "x − ln|x + 1| + C",
+      "difficulty": 2
+    },
+    {
+      "id": "int-036",
+      "subject": "Maths",
+      "topic": "Mixed — choose the method",
+      "statement": "∫ eˣ·sin x dx",
+      "answer": "(eˣ·(sin x − cos x))/2 + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-037",
+      "subject": "Maths",
+      "topic": "Mixed — choose the method",
+      "statement": "∫ x·√(x + 1) dx",
+      "answer": "(2/5)·(x + 1)^(5/2) − (2/3)·(x + 1)^(3/2) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-038",
+      "subject": "Maths",
+      "topic": "Mixed — choose the method",
+      "statement": "∫ 1/(x² + 2x + 2) dx",
+      "answer": "arctan(x + 1) + C",
+      "difficulty": 3
+    },
+    {
+      "id": "int-039",
+      "subject": "Maths",
+      "topic": "Mixed — choose the method",
+      "statement": "∫ (ln x)/x² dx",
+      "answer": "−(ln x)/x − 1/x + C",
+      "difficulty": 3
     }
   ]
 };

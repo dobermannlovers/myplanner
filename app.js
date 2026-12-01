@@ -83,6 +83,10 @@ function load() {
     (seed.events || []).forEach(ev => {
       if (!haveEv.has(ev.id)) stored.events.push(JSON.parse(JSON.stringify(ev)));
     });
+    const havePlans = new Set((stored.plans || []).map(x => x.id));
+    (seed.plans || []).forEach(p => {
+      if (!havePlans.has(p.id)) stored.plans.push(JSON.parse(JSON.stringify(p)));
+    });
     stored.seedVersion = seed.seedVersion;
   }
   stored.settings = Object.assign(
@@ -132,23 +136,22 @@ function exercisePool(subject) {
 
 function generatePlan(opts) {
   const pool = exercisePool(opts.subject);
-  const slots = [];
-  let d = opts.startDate;
-  while (d <= opts.testDate) {
-    freeSlots(d).forEach(s => slots.push(Object.assign({ date: d }, s)));
-    d = addDays(d, 1);
-  }
   const assignments = [];
-  let i = 0;
-  for (const slot of slots) {
-    if (i >= pool.length) break;
-    assignments.push({
-      date: slot.date,
-      start: slot.start,
-      end: slot.end,
-      exerciseIds: pool.slice(i, i + opts.perSession).map(x => x.id)
-    });
-    i += opts.perSession;
+  const plannedSoFar = () => assignments.reduce((n, a) => n + a.exerciseIds.length, 0);
+  let d = opts.startDate;
+  while (d < opts.testDate && plannedSoFar() < pool.length) {
+    const slots = freeSlots(d).sort((a, b) =>
+      (toMin(b.end) - toMin(b.start)) - (toMin(a.end) - toMin(a.start)));
+    if (slots.length) {
+      const s = slots[0];
+      assignments.push({
+        date: d,
+        start: s.start,
+        end: s.end,
+        exerciseIds: pool.slice(plannedSoFar(), plannedSoFar() + opts.perSession).map(x => x.id)
+      });
+    }
+    d = addDays(d, 1);
   }
   return {
     id: uid(),
@@ -158,7 +161,7 @@ function generatePlan(opts) {
     perSession: opts.perSession,
     startDate: opts.startDate,
     assignments,
-    planned: i,
+    planned: plannedSoFar(),
     total: pool.length,
     active: true,
     createdAt: Date.now()
