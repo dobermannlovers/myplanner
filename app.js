@@ -145,6 +145,8 @@ function generatePlan(opts) {
   const assignments = [];
   const plannedSoFar = () => assignments.reduce((n, a) => n + a.exerciseIds.length, 0);
   const perDay = ds => {
+    const dov = opts.dateOverrides;
+    if (dov && dov[ds] != null) return dov[ds];
     const ov = opts.dayOverrides;
     const dow = parseDate(ds).getDay();
     return (ov && ov[dow] != null) ? ov[dow] : opts.perSession;
@@ -504,6 +506,7 @@ function regeneratePlan(p) {
     testDate: p.testDate,
     perSession: p.perSession,
     dayOverrides: p.dayOverrides || null,
+    dateOverrides: p.dateOverrides || null,
     topics: p.topics || null,
     startDate: p.startDate < todayStr() ? todayStr() : p.startDate
   });

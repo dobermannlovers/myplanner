@@ -1,5 +1,5 @@
 window.DEFAULT_DATA = {
-  "seedVersion": 4,
+  "seedVersion": 5,
   "settings": {
     "weekdayStart": "17:00",
     "weekdayEnd": "21:30",
@@ -189,6 +189,20 @@ window.DEFAULT_DATA = {
       "type": "test",
       "date": "2027-05-28",
       "subject": "Complexity"
+    },
+    {
+      "id": "ev-kholle-calc-dec07",
+      "title": "Calculus kholle",
+      "type": "test",
+      "date": "2026-12-07",
+      "subject": "Maths"
+    },
+    {
+      "id": "ev-presentation-dec09",
+      "title": "Presentation",
+      "type": "deadline",
+      "date": "2026-12-09",
+      "subject": "Oral communication"
     }
   ],
   "plans": [
@@ -275,7 +289,7 @@ window.DEFAULT_DATA = {
       "createdAt": 1764600000000
     },
     {
-      "id": "plan-td-integrals",
+      "id": "plan-td-integrals-v2",
       "subject": "Maths",
       "goal": "TD integrals until the DE — 3/day, 5 on Fri & weekend, progressive difficulty",
       "testDate": "2026-12-14",
@@ -284,6 +298,10 @@ window.DEFAULT_DATA = {
         "0": 5,
         "5": 5,
         "6": 5
+      },
+      "dateOverrides": {
+        "2026-12-08": 5,
+        "2026-12-12": 3
       },
       "topics": [
         "TD 5 — Basic primitives",
@@ -332,7 +350,7 @@ window.DEFAULT_DATA = {
         {
           "date": "2026-12-05",
           "start": "10:00",
-          "end": "18:00",
+          "end": "13:30",
           "exerciseIds": [
             "td-012",
             "td-013",
@@ -344,7 +362,7 @@ window.DEFAULT_DATA = {
         {
           "date": "2026-12-06",
           "start": "10:00",
-          "end": "18:00",
+          "end": "13:30",
           "exerciseIds": [
             "td-017",
             "td-018",
@@ -356,7 +374,7 @@ window.DEFAULT_DATA = {
         {
           "date": "2026-12-07",
           "start": "19:10",
-          "end": "21:30",
+          "end": "20:30",
           "exerciseIds": [
             "td-022",
             "td-023",
@@ -365,53 +383,53 @@ window.DEFAULT_DATA = {
         },
         {
           "date": "2026-12-08",
-          "start": "17:00",
-          "end": "21:30",
+          "start": "18:15",
+          "end": "20:45",
           "exerciseIds": [
             "td-025",
             "td-026",
-            "td-027"
+            "td-027",
+            "td-028",
+            "td-029"
           ]
         },
         {
           "date": "2026-12-09",
           "start": "18:10",
-          "end": "21:30",
+          "end": "19:40",
           "exerciseIds": [
-            "td-028",
-            "td-029",
-            "td-030"
+            "td-030",
+            "td-031",
+            "td-032"
           ]
         },
         {
           "date": "2026-12-10",
           "start": "19:20",
-          "end": "21:30",
+          "end": "20:20",
           "exerciseIds": [
-            "td-031",
-            "td-032",
-            "td-033"
+            "td-033",
+            "td-034",
+            "td-035"
           ]
         },
         {
           "date": "2026-12-11",
           "start": "17:00",
-          "end": "21:30",
+          "end": "19:00",
           "exerciseIds": [
-            "td-034",
-            "td-035",
             "td-036",
             "td-037",
-            "td-038"
+            "td-038",
+            "td-039",
+            "td-040"
           ]
         },
         {
           "date": "2026-12-12",
-          "start": "12:10",
-          "end": "18:00",
+          "start": "14:00",
+          "end": "16:00",
           "exerciseIds": [
-            "td-039",
-            "td-040",
             "td-041",
             "td-042",
             "td-043"
@@ -420,7 +438,7 @@ window.DEFAULT_DATA = {
         {
           "date": "2026-12-13",
           "start": "10:00",
-          "end": "18:00",
+          "end": "13:30",
           "exerciseIds": [
             "td-044",
             "td-045",
@@ -433,11 +451,141 @@ window.DEFAULT_DATA = {
       "planned": 48,
       "total": 48,
       "active": true,
-      "createdAt": 1764600000000
+      "createdAt": 1764600000001
+    },
+    {
+      "id": "plan-kholle-rehearsal",
+      "subject": "Maths",
+      "goal": "Kholle rehearsal before Monday Dec 7",
+      "testDate": "2026-12-07",
+      "perSession": 1,
+      "dayOverrides": null,
+      "dateOverrides": null,
+      "topics": [
+        "Kholle rehearsal"
+      ],
+      "startDate": "2026-12-05",
+      "assignments": [
+        {
+          "date": "2026-12-05",
+          "start": "14:00",
+          "end": "15:30",
+          "exerciseIds": [
+            "khr-1"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "start": "14:00",
+          "end": "16:00",
+          "exerciseIds": [
+            "khr-2"
+          ]
+        }
+      ],
+      "planned": 2,
+      "total": 2,
+      "active": true,
+      "createdAt": 1764600000002
+    },
+    {
+      "id": "plan-presentation",
+      "subject": "Oral communication",
+      "goal": "Presentation prep — presenting Wednesday Dec 9",
+      "testDate": "2026-12-09",
+      "perSession": 1,
+      "dayOverrides": null,
+      "dateOverrides": null,
+      "topics": [
+        "Presentation"
+      ],
+      "startDate": "2026-12-08",
+      "assignments": [
+        {
+          "date": "2026-12-08",
+          "start": "17:00",
+          "end": "18:15",
+          "exerciseIds": [
+            "pres-1"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "start": "08:15",
+          "end": "09:00",
+          "exerciseIds": [
+            "pres-2"
+          ]
+        }
+      ],
+      "planned": 2,
+      "total": 2,
+      "active": true,
+      "createdAt": 1764600000003
+    },
+    {
+      "id": "plan-algebra-de",
+      "subject": "General Algebra",
+      "goal": "Algebra DE revision — exam Saturday Dec 12 morning",
+      "testDate": "2026-12-12",
+      "perSession": 1,
+      "dayOverrides": null,
+      "dateOverrides": null,
+      "topics": [
+        "Algebra DE"
+      ],
+      "startDate": "2026-12-07",
+      "assignments": [
+        {
+          "date": "2026-12-07",
+          "start": "20:30",
+          "end": "21:30",
+          "exerciseIds": [
+            "alg-1"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "start": "20:45",
+          "end": "21:30",
+          "exerciseIds": [
+            "alg-2"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "start": "19:40",
+          "end": "21:10",
+          "exerciseIds": [
+            "alg-3"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "start": "20:20",
+          "end": "21:20",
+          "exerciseIds": [
+            "alg-4"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "start": "19:00",
+          "end": "21:00",
+          "exerciseIds": [
+            "alg-5"
+          ]
+        }
+      ],
+      "planned": 5,
+      "total": 5,
+      "active": true,
+      "createdAt": 1764600000004
     }
   ],
   "removedPlans": [
-    "plan-calc1-de"
+    "plan-calc1-de",
+    "plan-td-integrals"
   ],
   "schedule": [
     {
@@ -3403,6 +3551,87 @@ window.DEFAULT_DATA = {
       "statement": "∫ (ln x)/x² dx",
       "answer": "−(ln x)/x − 1/x + C",
       "difficulty": 3
+    },
+    {
+      "id": "khr-1",
+      "subject": "Maths",
+      "topic": "Kholle rehearsal",
+      "statement": "Kholle rehearsal 1 — redo the 3 remaining demos (Lagrange p.102, L'Hopital p.104, Torricelli-Barrow p.149) aloud, on paper, from memory",
+      "answer": "Compare against your kholle sheet afterwards",
+      "difficulty": 2,
+      "done": false
+    },
+    {
+      "id": "khr-2",
+      "subject": "Maths",
+      "topic": "Kholle rehearsal",
+      "statement": "Kholle rehearsal 2 — full run-through: all 8 demos (I.1-I.8) + 8 analyses (II.a-h), out loud, timed, no notes",
+      "answer": "Note the demos that stall and re-drill them",
+      "difficulty": 3,
+      "done": false
+    },
+    {
+      "id": "pres-1",
+      "subject": "Oral communication",
+      "topic": "Presentation",
+      "statement": "Presentation prep — finalise content/slides and do one full dry run out loud",
+      "answer": "Time yourself; trim anything over the limit",
+      "difficulty": 1,
+      "done": false
+    },
+    {
+      "id": "pres-2",
+      "subject": "Oral communication",
+      "topic": "Presentation",
+      "statement": "Presentation morning — final run-through, out loud, standing, timed",
+      "answer": "Just the opening and closing needs to be word-perfect",
+      "difficulty": 1,
+      "done": false
+    },
+    {
+      "id": "alg-1",
+      "subject": "General Algebra",
+      "topic": "Algebra DE",
+      "statement": "Algebra DE 1/5 — skim all algebra lecture notes; write every definition and theorem on one recap sheet",
+      "answer": "This sheet becomes your last-hour review on exam day",
+      "difficulty": 1,
+      "done": false
+    },
+    {
+      "id": "alg-2",
+      "subject": "General Algebra",
+      "topic": "Algebra DE",
+      "statement": "Algebra DE 2/5 — redo the worked examples from the lectures without looking at the solutions",
+      "answer": "Mark any example that fails; redo it on Thursday",
+      "difficulty": 2,
+      "done": false
+    },
+    {
+      "id": "alg-3",
+      "subject": "General Algebra",
+      "topic": "Algebra DE",
+      "statement": "Algebra DE 3/5 — redo 6-8 TD exercises spread across every topic seen so far",
+      "answer": "Pick one exercise per topic minimum",
+      "difficulty": 3,
+      "done": false
+    },
+    {
+      "id": "alg-4",
+      "subject": "General Algebra",
+      "topic": "Algebra DE",
+      "statement": "Algebra DE 4/5 — redo every exercise you got wrong, then re-read the recap sheet",
+      "answer": "Focus on method, not speed, today",
+      "difficulty": 4,
+      "done": false
+    },
+    {
+      "id": "alg-5",
+      "subject": "General Algebra",
+      "topic": "Algebra DE",
+      "statement": "Algebra DE 5/5 — timed mock DE (90 min) under exam conditions, then correct your mistakes",
+      "answer": "This is the day before; nothing new after this",
+      "difficulty": 5,
+      "done": false
     }
   ]
 };
